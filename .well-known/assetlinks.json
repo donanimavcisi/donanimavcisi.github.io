@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.donanimavcisi.twa",
+    "sha256_cert_fingerprints": ["AC:87:ED:26:A6:92:D2:87:71:BC:23:61:57:D5:C0:9A:25:28:31:1C:24:95:5A:AC:0A:E0:9E:3F:72:FF:1D:B4"]
+  }
+}]
